@@ -1,0 +1,65 @@
+name: social_app
+description: A social community mobile application built with Flutter.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Navigation
+  go_router: ^13.2.0
+
+  # Network
+  dio: ^5.4.3
+
+  # Local Storage
+  flutter_secure_storage: ^9.0.0
+  shared_preferences: ^2.2.3
+
+  # Firebase (Push Notifications)
+  firebase_core: ^2.30.1
+  firebase_messaging: ^14.9.1
+
+  # UI & Media
+  cached_network_image: ^3.3.1
+  image_picker: ^1.1.2
+  photo_view: ^0.14.0
+  flutter_svg: ^2.0.10+1
+
+  # Real-time
+  web_socket_channel: ^2.4.5
+  stomp_dart_client: ^0.4.4
+
+  # Utils
+  intl: ^0.19.0
+  timeago: ^3.6.1
+  jwt_decoder: ^2.0.1
+  equatable: ^2.0.5
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.9.0
+
+  # Icons & Fonts
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.9
+  freezed: ^2.5.2
+  json_serializable: ^6.8.0
+  riverpod_generator: ^2.4.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
