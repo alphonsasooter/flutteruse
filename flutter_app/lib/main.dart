@@ -29,7 +29,7 @@ class MyApp extends ConsumerWidget {
     // ✅ Get GoRouter from Riverpod
     final router = ref.watch(routerProvider);
 
-    return MaterialApp.router(
+return MaterialApp.router(
       title: 'SocialApp',
       debugShowCheckedModeBanner: false,
 
@@ -39,6 +39,8 @@ class MyApp extends ConsumerWidget {
 
       // ✅ Router
       routerConfig: router,
-    );
-  }
+      );
+     } 
 }
+
+ 
